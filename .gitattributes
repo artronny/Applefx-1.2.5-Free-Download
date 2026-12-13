@@ -1,0 +1,10 @@
+*.zxp binary
+*.png binary
+*.p12 binary
+*.xml text eol=lf
+*.jsx text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.bat text eol=crlf

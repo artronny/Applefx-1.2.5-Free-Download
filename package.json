@@ -1,8 +1,15 @@
 {
   "name": "ae-script-project",
-  "version": "1.0.0",
-  "description": "After Effects ExtendScript Development Environment",
+  "version": "1.2.5",
+  "description": "AppleFX — After Effects CEP Extension & ZXP Package",
   "scripts": {
-    "deploy": "node scripts/deploy.js"
+    "build:zxp": "node scripts/build-zxp.js",
+    "zxp": "node scripts/build-zxp.js",
+    "deploy": "node scripts/deploy.js",
+    "ui": "node scripts/serve-ui.js",
+    "test": "node scripts/test-all.js"
+  },
+  "devDependencies": {
+    "zxp-sign-cmd": "^2.0.0"
   }
 }
