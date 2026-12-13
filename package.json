@@ -1,0 +1,8 @@
+{
+  "name": "ae-script-project",
+  "version": "1.0.0",
+  "description": "After Effects ExtendScript Development Environment",
+  "scripts": {
+    "deploy": "node scripts/deploy.js"
+  }
+}
