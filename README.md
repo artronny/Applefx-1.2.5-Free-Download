@@ -1,6 +1,6 @@
 # AppleFX v1.2.5 — Free Download (After Effects `.ZXP` Extension)
 
-**Free Download AppleFX for Adobe After Effects (Windows & macOS)** — A complete all-in-one After Effects extension featuring **73 presets** across **Easing, Text Animations, Transitions, Liquid Glass, Layer Styles, Camera Shakes, and Expressions**.
+**Created by [artronny](https://artronny.vercel.app)** · **Free Download AppleFX for Adobe After Effects (Windows & macOS)** — A complete all-in-one After Effects extension featuring **73 presets** across **Easing, Text Animations, Transitions, Liquid Glass, Layer Styles, Camera Shakes, and Expressions**.
 
 | Extension | Free Download (`.zxp`) | Compatible With |
 | :--- | :--- | :--- |
@@ -41,6 +41,12 @@
 - **Is AppleFX ZXP safe and free?** Yes — `AppleFX.zxp` is 100% free to download and digitally signed for ZXPInstaller on Windows and macOS.
 - **Which After Effects versions are supported?** Adobe After Effects CC 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, and 2026+ on both Windows 10/11 and macOS (Intel & Apple Silicon).
 - **Want the companion timeline utility extension?** [**Free Download Cortex.zxp**](https://github.com/artronny/cortex/releases/download/v2.0.0/Cortex.zxp) (`Window > Extensions > Cortex`).
+
+---
+
+## Credits
+
+Created & maintained by **[artronny](https://artronny.vercel.app)** — Visit **[artronny.vercel.app](https://artronny.vercel.app)** for more tools, extensions, and creative work.
 
 <details>
 <summary>Developer Build & Source Commands (Optional)</summary>
