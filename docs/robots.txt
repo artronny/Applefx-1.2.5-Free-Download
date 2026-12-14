@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://artronny.github.io/ae/sitemap.xml
+Sitemap: https://artronny.github.io/Applefx-1.2.5-Free-Download/sitemap.xml

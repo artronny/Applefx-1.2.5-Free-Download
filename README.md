@@ -4,17 +4,17 @@
 
 | Extension | Free Download (`.zxp`) | Compatible With |
 | :--- | :--- | :--- |
-| **AppleFX v1.2.5** | [**⬇️ Free Download AppleFX.zxp**](https://github.com/artronny/ae/releases/download/v1.2.5/AppleFX.zxp) | After Effects CC 2018 – 2026+ (Win & Mac) |
+| **AppleFX v1.2.5** | [**⬇️ Free Download AppleFX.zxp**](https://github.com/artronny/Applefx-1.2.5-Free-Download/releases/download/v1.2.5/AppleFX.zxp) | After Effects CC 2018 – 2026+ (Win & Mac) |
 | **Cortex v2.0.0** *(Companion Deck)* | [**⬇️ Free Download Cortex.zxp**](https://github.com/artronny/cortex/releases/download/v2.0.0/Cortex.zxp) | After Effects CC 2018 – 2026+ (Win & Mac) |
 
-> 🌐 **Official Download Page:** https://artronny.github.io/ae/  
-> 📦 **All Releases:** https://github.com/artronny/ae/releases/latest
+> 🌐 **Official Download Page:** https://artronny.github.io/Applefx-1.2.5-Free-Download/  
+> 📦 **All Releases:** https://github.com/artronny/Applefx-1.2.5-Free-Download/releases/latest
 
 ---
 
 ## How to Install AppleFX Free (Windows & Mac)
 
-1. Click [**Free Download AppleFX.zxp**](https://github.com/artronny/ae/releases/download/v1.2.5/AppleFX.zxp) above.
+1. Click [**Free Download AppleFX.zxp**](https://github.com/artronny/Applefx-1.2.5-Free-Download/releases/download/v1.2.5/AppleFX.zxp) above.
 2. Open **[ZXPInstaller](https://zxpinstaller.com/)** or **[aescripts + aeplugins ZXP/UXP Installer](https://aescripts.com/learn/zxp-installer/)**.
 3. **Drag & Drop `AppleFX.zxp`** into the installer window.
 4. Restart **Adobe After Effects** and open:
