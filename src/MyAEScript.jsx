@@ -140,7 +140,7 @@
         win.spacing = 8;
         win.margins = 14;
 
-        var title = win.add("statictext", undefined, "AppleFX 1.2.5 — ScriptUI Quick Panel");
+        var title = win.add("statictext", undefined, "AppleFX 1.2.5 · by artronny (artronny.vercel.app)");
         title.alignment = ["center", "top"];
 
         var catNames = [];
