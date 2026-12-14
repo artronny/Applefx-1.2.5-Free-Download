@@ -1,60 +1,56 @@
-# AppleFX 1.2.5 — After Effects Extension (`.zxp`)
+# AppleFX v1.2.5 — Free Download (After Effects `.ZXP` Extension)
 
-Complete Adobe After Effects CEP extension with **7 categories** and **73 presets** (`Easing`, `Text`, `Transitions`, `Glass`, `Styles`, `Shakes`, `Expressions`), digitally signed as an Adobe `.zxp` bundle for **Windows & macOS**.
+**Free Download AppleFX for Adobe After Effects (Windows & macOS)** — A complete all-in-one After Effects extension featuring **73 presets** across **Easing, Text Animations, Transitions, Liquid Glass, Layer Styles, Camera Shakes, and Expressions**.
+
+| Extension | Free Download (`.zxp`) | Compatible With |
+| :--- | :--- | :--- |
+| **AppleFX v1.2.5** | [**⬇️ Free Download AppleFX.zxp**](https://github.com/artronny/ae/releases/download/v1.2.5/AppleFX.zxp) | After Effects CC 2018 – 2026+ (Win & Mac) |
+| **Cortex v2.0.0** *(Companion Deck)* | [**⬇️ Free Download Cortex.zxp**](https://github.com/artronny/cortex/releases/download/v2.0.0/Cortex.zxp) | After Effects CC 2018 – 2026+ (Win & Mac) |
+
+> 🌐 **Official Download Page:** https://artronny.github.io/ae/  
+> 📦 **All Releases:** https://github.com/artronny/ae/releases/latest
 
 ---
 
-## 1-Click ZXP Download (Windows & Mac)
+## How to Install AppleFX Free (Windows & Mac)
 
-- **Direct Download (`AppleFX.zxp`):**  
-  👉 **[Download AppleFX.zxp](https://github.com/artronny/ae/raw/main/AppleFX.zxp)** *(or grab `dist/AppleFX-1.2.5.zxp` from this repo)*
-
----
-
-## Install on Windows or Mac (via ZXPInstaller)
-
-1. Download **[AppleFX.zxp](https://github.com/artronny/ae/raw/main/AppleFX.zxp)**.
+1. Click [**Free Download AppleFX.zxp**](https://github.com/artronny/ae/releases/download/v1.2.5/AppleFX.zxp) above.
 2. Open **[ZXPInstaller](https://zxpinstaller.com/)** or **[aescripts + aeplugins ZXP/UXP Installer](https://aescripts.com/learn/zxp-installer/)**.
-3. **Drag & Drop `AppleFX.zxp`** onto the installer window.
+3. **Drag & Drop `AppleFX.zxp`** into the installer window.
 4. Restart **Adobe After Effects** and open:
-   > **`Window > Extensions > AppleFX`**
+   **`Window > Extensions > AppleFX`**
 
-*(Tip: Make sure **`Edit > Preferences > Scripting & Expressions > Allow Scripts to Write Files and Access Network`** is enabled in After Effects.)*
-
-### Alternative 1-Click Windows Install (Without ZXPInstaller)
-If you clone or download this repository as a `.zip` on Windows, simply double-click **`install-windows.bat`**. It automatically enables CEP `PlayerDebugMode` (`CSXS 7–12`) and installs the extension into `%APPDATA%\Adobe\CEP\extensions\com.applefx.panel`.
+*(One-click Windows alternative: download the repo ZIP and double-click `install-windows.bat`.)*
 
 ---
 
-## Project Structure
+## What's Included in AppleFX Free Download (73 Presets)
 
-```text
-ae-script-project/
-├── AppleFX.zxp              # Ready-to-install signed ZXP package
-├── dist/
-│   ├── AppleFX.zxp          # Signed ZXP package
-│   └── AppleFX-1.2.5.zxp    # Versioned signed ZXP package
-├── CSXS/
-│   └── manifest.xml         # Adobe CEP 7+ manifest (AE CC 2018 – 2026+)
-├── ui/                      # Studio UI (HTML, CSS, 73 presets, CSInterface bridge)
-├── host/
-│   └── AppleFX.jsx          # Pure ES3 After Effects ExtendScript engine
-├── src/
-│   └── MyAEScript.jsx       # Standalone dockable ScriptUI fallback panel
-├── scripts/
-│   ├── build-zxp.js         # Official Adobe ZXPSignCmd packager & verifier
-│   ├── deploy.js            # Local Mac/Windows CEP & ScriptUI deployer
-│   ├── serve-ui.js          # Localhost UI preview server (port 4173)
-│   └── test-all.js          # 0–100% automated ES3, CEP & ZXP test suite
-└── install-windows.bat      # 1-click Windows installer helper
-```
+- **Easing (9 Curves + Custom Bezier Editor):** Apple Standard, Emphasized, Decelerated, Accelerated, Spring Soft, Spring Bouncy, Snap, Anticipate, Bouncy.
+- **Text Animations (24 Presets):** Hero Reveal, Slide Up, Slide, Scale Bounce, Color Scale, Skew Color, Word Stagger, Letter Stagger, Word Bounce, Burst, Typewriter, Bounce Up, Bounce Rotate, Soft Bounce, Iris, Number Counter, Elastic In, Scramble, Drift, Hover, Wiggle Letters, Breathe, Sway, Wave.
+- **Transitions & Stagger (12 Presets):** Pop In, Zoom, Whip Pan, Spin In, Blur, Iris, Rise, Drop, Pop, Slide, Fade, Carousel.
+- **Liquid Glass (3 Presets):** Liquid Glass, Colored Glass, Glass Object (with Width, Height, Corner Radius, Frost Blur, Glow).
+- **Layer Styles (9 Presets):** Soft Shadow, Glow, Hairline, Inner Highlight, Light Sweep, Display, Chrome, Liquid Color, Anamorphic Streak.
+- **Camera Shakes (5 Presets):** Bump, Zoom Punch, Whip, Slam, Jitter.
+- **Expressions (11 Presets):** Wiggle, Bounce, Bounce Out, Loop Out, Random Seed, Sine Wave, Hover Float, Throw, Breathe, Auto-Fade, Flicker.
 
-## Developer Commands
+---
+
+## Frequently Asked Questions (FAQ)
+
+- **Is AppleFX ZXP safe and free?** Yes — `AppleFX.zxp` is 100% free to download and digitally signed for ZXPInstaller on Windows and macOS.
+- **Which After Effects versions are supported?** Adobe After Effects CC 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, and 2026+ on both Windows 10/11 and macOS (Intel & Apple Silicon).
+- **Want the companion timeline utility extension?** [**Free Download Cortex.zxp**](https://github.com/artronny/cortex/releases/download/v2.0.0/Cortex.zxp) (`Window > Extensions > Cortex`).
+
+<details>
+<summary>Developer Build & Source Commands (Optional)</summary>
 
 ```bash
-npm install          # Install dev dependencies (zxp-sign-cmd)
-npm run ui           # Preview UI at http://localhost:4173
-npm run zxp          # Build & cryptographically verify AppleFX.zxp
-npm run deploy       # Deploy unpacked extension directly to local CEP folder
-npm test             # Run all 18 automated ES3, CEP, CEF & ZXP tests
+npm install
+npm run ui       # Local UI preview at http://localhost:4173
+npm run zxp      # Build & sign AppleFX.zxp
+npm run deploy   # Deploy unpacked extension to local CEP folder
+npm test         # Run 18 automated ES3, CEP & ZXP tests
 ```
+
+</details>
